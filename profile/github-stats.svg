@@ -47,7 +47,7 @@
             
             <text x="25" y="128" class="icon">⑂</text>
             <text x="55" y="128" class="label">Total Personal Repos:</text>
-            <text x="300" y="128" class="value">29</text>
+            <text x="300" y="128" class="value">30</text>
             
             <text x="25" y="156" class="icon">!</text>
             <text x="55" y="156" class="label">Active Repos:</text>
@@ -55,7 +55,7 @@
             
             <text x="25" y="184" class="icon">▣</text>
             <text x="55" y="184" class="label">Private Repos:</text>
-            <text x="300" y="184" class="value">15</text>
+            <text x="300" y="184" class="value">16</text>
             
 
   <circle cx="400" cy="106" r="49" stroke="#153f37" stroke-width="7"/>
